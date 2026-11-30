@@ -39,7 +39,7 @@
         "entry_date": "2026-11-25",
         "entry_price": 570.285,
         "entry_debit": 2284.3906245,
-        "days_held": 1,
+        "days_held": 2,
         "stop": 524.0,
         "target": 760.0,
         "max_hold_days": 3
@@ -255,6 +255,13 @@
           "position_market_value": 2572.0,
           "equity": 99732.46,
           "mark_basis": "estimated liquidation, incl. fees and slippage"
+        },
+        {
+          "date": "2026-11-30",
+          "cash": 97173.13,
+          "position_market_value": 2840.0,
+          "equity": 99999.15,
+          "mark_basis": "estimated liquidation, incl. fees and slippage"
         }
       ],
       "pending": null,
@@ -391,29 +398,17 @@
           "position_market_value": 0.0,
           "equity": 100000.0,
           "mark_basis": "estimated liquidation, incl. fees and slippage"
+        },
+        {
+          "date": "2026-11-30",
+          "cash": 100000.0,
+          "position_market_value": 0.0,
+          "equity": 100000.0,
+          "mark_basis": "estimated liquidation, incl. fees and slippage"
         }
       ],
-      "pending": {
-        "plan_id": "2026-11-25-3037-MEAN_REVERSION-B",
-        "pair_id": "2026-11-25-3037-MEAN_REVERSION",
-        "version": "B",
-        "symbol": "3037",
-        "strategy": "MEAN_REVERSION",
-        "signal_date": "2026-11-25",
-        "ready_date": "2026-11-26",
-        "entry_limit": 643.0,
-        "stop": 496.5,
-        "target": 732.0,
-        "shares": 2,
-        "max_hold_days": 3,
-        "estimated_net_loss": -300.36,
-        "estimated_net_win": 168.32,
-        "net_rr": 0.56,
-        "status": "CONFIRMED_RESEARCH_CANDIDATE",
-        "source": "EOD completed OHLCV, unverified historical edge",
-        "execution_rule": "Fill modeled only at next eligible session OPEN <= limit and OPEN > stop. No OHLC high-touch assumed filled."
-      },
-      "unfilled_count": 1,
+      "pending": null,
+      "unfilled_count": 2,
       "realized_pnl": 0.0
     }
   },
