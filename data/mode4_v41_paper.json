@@ -29,21 +29,8 @@
   },
   "ab_shadow_accounts": {
     "A": {
-      "cash": 97173.1257738714,
-      "position": {
-        "version": "A",
-        "symbol": "3037",
-        "pair_id": "2026-11-24-3037-MEAN_REVERSION",
-        "plan_id": "2026-11-24-3037-MEAN_REVERSION-A",
-        "shares": 4,
-        "entry_date": "2026-11-25",
-        "entry_price": 570.285,
-        "entry_debit": 2284.3906245,
-        "days_held": 2,
-        "stop": 524.0,
-        "target": 760.0,
-        "max_hold_days": 3
-      },
+      "cash": 100194.1801910214,
+      "position": null,
       "events": [
         {
           "event_id": "2026-11-02-0050-MEAN_REVERSION-A-2026-11-03-MODELED_BUY",
@@ -127,6 +114,19 @@
           "shares": 4,
           "price": 570.285,
           "evidence": "Modeled next-session OPEN fill with slippage; not brokerage"
+        },
+        {
+          "event_id": "2026-11-24-3037-MEAN_REVERSION-A-2026-12-02-MODELED_SELL",
+          "date": "2026-12-02",
+          "type": "MODELED_SELL",
+          "account": "PAPER_SHADOW_A",
+          "symbol": "3037",
+          "pair_id": "2026-11-24-3037-MEAN_REVERSION",
+          "shares": 4,
+          "price": 758.6205,
+          "reason": "TIME_EXIT_CLOSE",
+          "pnl": 736.66,
+          "evidence": "Conservative daily-OHLC modeled exit; not brokerage"
         }
       ],
       "daily_equity": [
@@ -262,11 +262,18 @@
           "position_market_value": 2840.0,
           "equity": 99999.15,
           "mark_basis": "estimated liquidation, incl. fees and slippage"
+        },
+        {
+          "date": "2026-12-02",
+          "cash": 100194.18,
+          "position_market_value": 0.0,
+          "equity": 100194.18,
+          "mark_basis": "estimated liquidation, incl. fees and slippage"
         }
       ],
       "pending": null,
       "unfilled_count": 5,
-      "realized_pnl": -542.48
+      "realized_pnl": 194.18
     },
     "B": {
       "cash": 100000.0,
@@ -401,6 +408,13 @@
         },
         {
           "date": "2026-11-30",
+          "cash": 100000.0,
+          "position_market_value": 0.0,
+          "equity": 100000.0,
+          "mark_basis": "estimated liquidation, incl. fees and slippage"
+        },
+        {
+          "date": "2026-12-02",
           "cash": 100000.0,
           "position_market_value": 0.0,
           "equity": 100000.0,
