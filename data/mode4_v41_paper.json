@@ -269,6 +269,13 @@
           "position_market_value": 0.0,
           "equity": 100194.18,
           "mark_basis": "estimated liquidation, incl. fees and slippage"
+        },
+        {
+          "date": "2026-12-03",
+          "cash": 100194.18,
+          "position_market_value": 0.0,
+          "equity": 100194.18,
+          "mark_basis": "estimated liquidation, incl. fees and slippage"
         }
       ],
       "pending": null,
@@ -415,6 +422,13 @@
         },
         {
           "date": "2026-12-02",
+          "cash": 100000.0,
+          "position_market_value": 0.0,
+          "equity": 100000.0,
+          "mark_basis": "estimated liquidation, incl. fees and slippage"
+        },
+        {
+          "date": "2026-12-03",
           "cash": 100000.0,
           "position_market_value": 0.0,
           "equity": 100000.0,

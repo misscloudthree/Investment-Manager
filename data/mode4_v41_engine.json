@@ -1,7 +1,7 @@
 {
   "schema": "mode4-v41-research-v1",
-  "generated_at_taipei": "2026-12-02T14:50:55.484858+08:00",
-  "latest_bar_date": "2026-12-02",
+  "generated_at_taipei": "2026-12-03T19:27:44.860924+08:00",
+  "latest_bar_date": "2026-12-03",
   "source_sha_note": "GitHub price snapshot; third-party Yahoo Finance; no broker validation",
   "coverage": {
     "target_count": 15,
@@ -10,34 +10,50 @@
   },
   "strategy_candidates": [
     {
-      "plan_id": "2026-12-02-2308-PULLBACK",
-      "symbol": "2308",
+      "plan_id": "2026-12-03-2317-PULLBACK",
+      "symbol": "2317",
       "strategy": "PULLBACK",
-      "signal_date": "2026-12-02",
-      "entry_limit": 1125.0,
-      "stop": 990.2,
-      "target": 1317.571,
+      "signal_date": "2026-12-03",
+      "entry_limit": 228.0,
+      "stop": 211.05,
+      "target": 252.214,
       "max_hold_days": 4,
-      "shares": 2,
-      "estimated_net_loss": -283.68,
-      "estimated_net_win": 367.84,
-      "net_rr": 1.297,
+      "shares": 21,
+      "estimated_net_loss": -386.99,
+      "estimated_net_win": 473.2,
+      "net_rr": 1.223,
       "status": "RESEARCH_PENDING",
       "execution_rule": "Next session open <= limit AND open > stop; fill at min(open, limit) with adverse slippage; otherwise unfilled; ambiguous daily bar treated conservatively."
     },
     {
-      "plan_id": "2026-12-02-2603-PULLBACK",
-      "symbol": "2603",
+      "plan_id": "2026-12-03-2382-PULLBACK",
+      "symbol": "2382",
       "strategy": "PULLBACK",
-      "signal_date": "2026-12-02",
-      "entry_limit": 256.0,
-      "stop": 240.75,
-      "target": 277.786,
+      "signal_date": "2026-12-03",
+      "entry_limit": 278.0,
+      "stop": 258.9,
+      "target": 305.286,
       "max_hold_days": 4,
-      "shares": 23,
-      "estimated_net_loss": -389.35,
-      "estimated_net_win": 458.29,
-      "net_rr": 1.177,
+      "shares": 19,
+      "estimated_net_loss": -397.29,
+      "estimated_net_win": 479.71,
+      "net_rr": 1.207,
+      "status": "RESEARCH_PENDING",
+      "execution_rule": "Next session open <= limit AND open > stop; fill at min(open, limit) with adverse slippage; otherwise unfilled; ambiguous daily bar treated conservatively."
+    },
+    {
+      "plan_id": "2026-12-03-2330-PULLBACK",
+      "symbol": "2330",
+      "strategy": "PULLBACK",
+      "signal_date": "2026-12-03",
+      "entry_limit": 2315.0,
+      "stop": 2172.0,
+      "target": 2519.286,
+      "max_hold_days": 4,
+      "shares": 2,
+      "estimated_net_loss": -316.3,
+      "estimated_net_win": 374.85,
+      "net_rr": 1.185,
       "status": "RESEARCH_PENDING",
       "execution_rule": "Next session open <= limit AND open > stop; fill at min(open, limit) with adverse slippage; otherwise unfilled; ambiguous daily bar treated conservatively."
     }
@@ -81,7 +97,7 @@
       "modeled_sells": 4,
       "unfilled_attempts": 5,
       "max_drawdown_pct_observed": 4.913,
-      "equity_as_of": "2026-12-02"
+      "equity_as_of": "2026-12-03"
     },
     "account_B": {
       "equity": 100000.0,
@@ -94,7 +110,7 @@
       "modeled_sells": 0,
       "unfilled_attempts": 2,
       "max_drawdown_pct_observed": 0.0,
-      "equity_as_of": "2026-12-02"
+      "equity_as_of": "2026-12-03"
     },
     "pending_A": null,
     "pending_B": null,
