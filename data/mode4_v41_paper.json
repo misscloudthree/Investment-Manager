@@ -276,9 +276,35 @@
           "position_market_value": 0.0,
           "equity": 100194.18,
           "mark_basis": "estimated liquidation, incl. fees and slippage"
+        },
+        {
+          "date": "2026-12-07",
+          "cash": 100194.18,
+          "position_market_value": 0.0,
+          "equity": 100194.18,
+          "mark_basis": "estimated liquidation, incl. fees and slippage"
         }
       ],
-      "pending": null,
+      "pending": {
+        "plan_id": "2026-12-07-2882-MEAN_REVERSION-A",
+        "pair_id": "2026-12-07-2882-MEAN_REVERSION",
+        "version": "A",
+        "symbol": "2882",
+        "strategy": "MEAN_REVERSION",
+        "signal_date": "2026-12-07",
+        "ready_date": "2026-12-07",
+        "entry_limit": 93.9,
+        "stop": 87.3,
+        "target": 104.0,
+        "shares": 55,
+        "max_hold_days": 3,
+        "estimated_net_loss": -396.58,
+        "estimated_net_win": 517.4,
+        "net_rr": 1.305,
+        "status": "RESEARCH_BUY_CANDIDATE",
+        "source": "EOD completed OHLCV, unverified historical edge",
+        "execution_rule": "Fill modeled only at next eligible session OPEN <= limit and OPEN > stop. No OHLC high-touch assumed filled."
+      },
       "unfilled_count": 5,
       "realized_pnl": 194.18
     },
@@ -433,6 +459,13 @@
           "position_market_value": 0.0,
           "equity": 100000.0,
           "mark_basis": "estimated liquidation, incl. fees and slippage"
+        },
+        {
+          "date": "2026-12-07",
+          "cash": 100000.0,
+          "position_market_value": 0.0,
+          "equity": 100000.0,
+          "mark_basis": "estimated liquidation, incl. fees and slippage"
         }
       ],
       "pending": null,
@@ -440,7 +473,27 @@
       "realized_pnl": 0.0
     }
   },
-  "ab_waiting_confirmation": null,
+  "ab_waiting_confirmation": {
+    "plan_id": "2026-12-07-2882-MEAN_REVERSION",
+    "symbol": "2882",
+    "strategy": "MEAN_REVERSION",
+    "signal_date": "2026-12-07",
+    "entry_limit": 93.9,
+    "stop": 87.3,
+    "target": 104.445,
+    "max_hold_days": 3,
+    "shares": 55,
+    "estimated_net_loss": -396.58,
+    "estimated_net_win": 541.75,
+    "net_rr": 1.366,
+    "status": "RESEARCH_PENDING",
+    "execution_rule": "Next session open <= limit AND open > stop; fill at min(open, limit) with adverse slippage; otherwise unfilled; ambiguous daily bar treated conservatively.",
+    "reversal_candle": true,
+    "close_location": 0.56,
+    "signal_high": 95.0,
+    "signal_low": 92.5,
+    "user_label": "A 積極低接研究 / B 反彈確認研究"
+  },
   "ab_started_after_date": "2026-10-28",
   "ab_enabled": true
 }
