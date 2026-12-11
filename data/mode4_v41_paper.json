@@ -29,8 +29,21 @@
   },
   "ab_shadow_accounts": {
     "A": {
-      "cash": 100194.1801910214,
-      "position": null,
+      "cash": 94789.7928977964,
+      "position": {
+        "version": "A",
+        "symbol": "2882",
+        "pair_id": "2026-12-09-2882-MEAN_REVERSION",
+        "plan_id": "2026-12-09-2882-MEAN_REVERSION-A",
+        "shares": 58,
+        "entry_date": "2026-12-11",
+        "entry_price": 93.0465,
+        "entry_debit": 5404.387293225001,
+        "days_held": 0,
+        "stop": 87.4,
+        "target": 102.5,
+        "max_hold_days": 3
+      },
       "events": [
         {
           "event_id": "2026-11-02-0050-MEAN_REVERSION-A-2026-11-03-MODELED_BUY",
@@ -127,6 +140,17 @@
           "reason": "TIME_EXIT_CLOSE",
           "pnl": 736.66,
           "evidence": "Conservative daily-OHLC modeled exit; not brokerage"
+        },
+        {
+          "event_id": "2026-12-09-2882-MEAN_REVERSION-A-2026-12-11-MODELED_BUY",
+          "date": "2026-12-11",
+          "type": "MODELED_BUY",
+          "account": "PAPER_SHADOW_A",
+          "symbol": "2882",
+          "pair_id": "2026-12-09-2882-MEAN_REVERSION",
+          "shares": 58,
+          "price": 93.0465,
+          "evidence": "Modeled next-session OPEN fill with slippage; not brokerage"
         }
       ],
       "daily_equity": [
@@ -290,28 +314,16 @@
           "position_market_value": 0.0,
           "equity": 100194.18,
           "mark_basis": "estimated liquidation, incl. fees and slippage"
+        },
+        {
+          "date": "2026-12-11",
+          "cash": 94789.79,
+          "position_market_value": 5440.4,
+          "equity": 100203.41,
+          "mark_basis": "estimated liquidation, incl. fees and slippage"
         }
       ],
-      "pending": {
-        "plan_id": "2026-12-09-2882-MEAN_REVERSION-A",
-        "pair_id": "2026-12-09-2882-MEAN_REVERSION",
-        "version": "A",
-        "symbol": "2882",
-        "strategy": "MEAN_REVERSION",
-        "signal_date": "2026-12-09",
-        "ready_date": "2026-12-09",
-        "entry_limit": 93.6,
-        "stop": 87.4,
-        "target": 102.5,
-        "shares": 58,
-        "max_hold_days": 3,
-        "estimated_net_loss": -395.01,
-        "estimated_net_win": 476.48,
-        "net_rr": 1.206,
-        "status": "RESEARCH_BUY_CANDIDATE",
-        "source": "EOD completed OHLCV, unverified historical edge",
-        "execution_rule": "Fill modeled only at next eligible session OPEN <= limit and OPEN > stop. No OHLC high-touch assumed filled."
-      },
+      "pending": null,
       "unfilled_count": 6,
       "realized_pnl": 194.18
     },
@@ -480,6 +492,13 @@
           "position_market_value": 0.0,
           "equity": 100000.0,
           "mark_basis": "estimated liquidation, incl. fees and slippage"
+        },
+        {
+          "date": "2026-12-11",
+          "cash": 100000.0,
+          "position_market_value": 0.0,
+          "equity": 100000.0,
+          "mark_basis": "estimated liquidation, incl. fees and slippage"
         }
       ],
       "pending": null,
@@ -488,24 +507,24 @@
     }
   },
   "ab_waiting_confirmation": {
-    "plan_id": "2026-12-09-2882-MEAN_REVERSION",
-    "symbol": "2882",
+    "plan_id": "2026-12-11-00919-MEAN_REVERSION",
+    "symbol": "00919",
     "strategy": "MEAN_REVERSION",
-    "signal_date": "2026-12-09",
-    "entry_limit": 93.6,
-    "stop": 87.463,
-    "target": 102.74,
+    "signal_date": "2026-12-11",
+    "entry_limit": 26.52,
+    "stop": 25.413,
+    "target": 28.366,
     "max_hold_days": 3,
-    "shares": 59,
-    "estimated_net_loss": -398.12,
-    "estimated_net_win": 498.79,
-    "net_rr": 1.253,
+    "shares": 324,
+    "estimated_net_loss": -399.29,
+    "estimated_net_win": 554.69,
+    "net_rr": 1.389,
     "status": "RESEARCH_PENDING",
     "execution_rule": "Next session open <= limit AND open > stop; fill at min(open, limit) with adverse slippage; otherwise unfilled; ambiguous daily bar treated conservatively.",
-    "reversal_candle": true,
-    "close_location": 0.783,
-    "signal_high": 94.1,
-    "signal_low": 91.8,
+    "reversal_candle": false,
+    "close_location": 0.024,
+    "signal_high": 26.93,
+    "signal_low": 26.51,
     "user_label": "A 積極低接研究 / B 反彈確認研究"
   },
   "ab_started_after_date": "2026-10-28",
