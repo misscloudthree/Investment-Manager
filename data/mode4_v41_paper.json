@@ -29,21 +29,8 @@
   },
   "ab_shadow_accounts": {
     "A": {
-      "cash": 94789.7928977964,
-      "position": {
-        "version": "A",
-        "symbol": "2882",
-        "pair_id": "2026-12-09-2882-MEAN_REVERSION",
-        "plan_id": "2026-12-09-2882-MEAN_REVERSION-A",
-        "shares": 58,
-        "entry_date": "2026-12-11",
-        "entry_price": 93.0465,
-        "entry_debit": 5404.387293225001,
-        "days_held": 1,
-        "stop": 87.4,
-        "target": 102.5,
-        "max_hold_days": 3
-      },
+      "cash": 99834.03830340141,
+      "position": null,
       "events": [
         {
           "event_id": "2026-11-02-0050-MEAN_REVERSION-A-2026-11-03-MODELED_BUY",
@@ -151,6 +138,19 @@
           "shares": 58,
           "price": 93.0465,
           "evidence": "Modeled next-session OPEN fill with slippage; not brokerage"
+        },
+        {
+          "event_id": "2026-12-09-2882-MEAN_REVERSION-A-2026-12-16-MODELED_SELL",
+          "date": "2026-12-16",
+          "type": "MODELED_SELL",
+          "account": "PAPER_SHADOW_A",
+          "symbol": "2882",
+          "pair_id": "2026-12-09-2882-MEAN_REVERSION",
+          "shares": 58,
+          "price": 87.3563,
+          "reason": "STOP_OR_ENTRY_DAY_STOP",
+          "pnl": -360.14,
+          "evidence": "Conservative daily-OHLC modeled exit; not brokerage"
         }
       ],
       "daily_equity": [
@@ -328,11 +328,37 @@
           "position_market_value": 5254.8,
           "equity": 100018.72,
           "mark_basis": "estimated liquidation, incl. fees and slippage"
+        },
+        {
+          "date": "2026-12-16",
+          "cash": 99834.04,
+          "position_market_value": 0.0,
+          "equity": 99834.04,
+          "mark_basis": "estimated liquidation, incl. fees and slippage"
         }
       ],
-      "pending": null,
+      "pending": {
+        "plan_id": "2026-12-16-2881-MEAN_REVERSION-A",
+        "pair_id": "2026-12-16-2881-MEAN_REVERSION",
+        "version": "A",
+        "symbol": "2881",
+        "strategy": "MEAN_REVERSION",
+        "signal_date": "2026-12-16",
+        "ready_date": "2026-12-16",
+        "entry_limit": 119.5,
+        "stop": 114.0,
+        "target": 128.5,
+        "shares": 63,
+        "max_hold_days": 3,
+        "estimated_net_loss": -396.35,
+        "estimated_net_win": 512.65,
+        "net_rr": 1.293,
+        "status": "RESEARCH_BUY_CANDIDATE",
+        "source": "EOD completed OHLCV, unverified historical edge",
+        "execution_rule": "Fill modeled only at next eligible session OPEN <= limit and OPEN > stop. No OHLC high-touch assumed filled."
+      },
       "unfilled_count": 6,
-      "realized_pnl": 194.18
+      "realized_pnl": -165.96
     },
     "B": {
       "cash": 100000.0,
@@ -513,32 +539,58 @@
           "position_market_value": 0.0,
           "equity": 100000.0,
           "mark_basis": "estimated liquidation, incl. fees and slippage"
+        },
+        {
+          "date": "2026-12-16",
+          "cash": 100000.0,
+          "position_market_value": 0.0,
+          "equity": 100000.0,
+          "mark_basis": "estimated liquidation, incl. fees and slippage"
         }
       ],
-      "pending": null,
+      "pending": {
+        "plan_id": "2026-12-15-2308-MEAN_REVERSION-B",
+        "pair_id": "2026-12-15-2308-MEAN_REVERSION",
+        "version": "B",
+        "symbol": "2308",
+        "strategy": "MEAN_REVERSION",
+        "signal_date": "2026-12-15",
+        "ready_date": "2026-12-16",
+        "entry_limit": 967.0,
+        "stop": 826.0,
+        "target": 1060.0,
+        "shares": 2,
+        "max_hold_days": 3,
+        "estimated_net_loss": -293.86,
+        "estimated_net_win": 171.84,
+        "net_rr": 0.585,
+        "status": "CONFIRMED_RESEARCH_CANDIDATE",
+        "source": "EOD completed OHLCV, unverified historical edge",
+        "execution_rule": "Fill modeled only at next eligible session OPEN <= limit and OPEN > stop. No OHLC high-touch assumed filled."
+      },
       "unfilled_count": 2,
       "realized_pnl": 0.0
     }
   },
   "ab_waiting_confirmation": {
-    "plan_id": "2026-12-15-2308-MEAN_REVERSION",
-    "symbol": "2308",
+    "plan_id": "2026-12-16-2881-MEAN_REVERSION",
+    "symbol": "2881",
     "strategy": "MEAN_REVERSION",
-    "signal_date": "2026-12-15",
-    "entry_limit": 919.0,
-    "stop": 826.257,
-    "target": 1063.95,
+    "signal_date": "2026-12-16",
+    "entry_limit": 119.5,
+    "stop": 114.057,
+    "target": 128.571,
     "max_hold_days": 3,
-    "shares": 4,
-    "estimated_net_loss": -394.32,
-    "estimated_net_win": 551.77,
-    "net_rr": 1.399,
+    "shares": 64,
+    "estimated_net_loss": -399.01,
+    "estimated_net_win": 525.31,
+    "net_rr": 1.317,
     "status": "RESEARCH_PENDING",
     "execution_rule": "Next session open <= limit AND open > stop; fill at min(open, limit) with adverse slippage; otherwise unfilled; ambiguous daily bar treated conservatively.",
-    "reversal_candle": false,
-    "close_location": 0.487,
-    "signal_high": 939.0,
-    "signal_low": 900.0,
+    "reversal_candle": true,
+    "close_location": 0.929,
+    "signal_high": 120.0,
+    "signal_low": 113.0,
     "user_label": "A 積極低接研究 / B 反彈確認研究"
   },
   "ab_started_after_date": "2026-10-28",
