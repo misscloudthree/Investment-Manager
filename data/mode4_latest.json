@@ -1,6 +1,6 @@
 {
   "schema": "mode4-ohlcv-v1",
-  "generated_at_taipei": "2026-12-18T23:43:56.441377+08:00",
+  "generated_at_taipei": "2026-12-22T02:53:23.181324+08:00",
   "data_basis": "completed_daily_candles",
   "source_notice": "Yahoo Finance third-party EOD data; not live execution or a validated edge",
   "groups": {
@@ -43,7 +43,7 @@
       "ticker": "0050.TW",
       "source": "Yahoo Finance via yfinance (unofficial; verify against exchange before real orders)",
       "date": "2026-12-18",
-      "bar_count": 167,
+      "bar_count": 166,
       "ohlcv": [
         {
           "date": "2026-08-10",
@@ -763,7 +763,7 @@
           "high": 92.7,
           "low": 89.5,
           "close": 90.0,
-          "volume": 153367378.0
+          "volume": 148765571.0
         }
       ],
       "indicators": {
@@ -771,10 +771,10 @@
         "ma20": 91.755,
         "ma60": 101.1475,
         "atr14": 3.55434,
-        "rsi14": 44.92719,
+        "rsi14": 44.92706,
         "kd_k": 46.25024,
         "kd_d": 31.68596,
-        "volume_ma20": 183043061.6
+        "volume_ma20": 182812971.25
       },
       "recent_20d_high": 100.2,
       "recent_20d_low": 82.05
@@ -784,7 +784,7 @@
       "ticker": "2881.TW",
       "source": "Yahoo Finance via yfinance (unofficial; verify against exchange before real orders)",
       "date": "2026-12-18",
-      "bar_count": 167,
+      "bar_count": 166,
       "ohlcv": [
         {
           "date": "2026-08-10",
@@ -1504,7 +1504,7 @@
           "high": 132.5,
           "low": 126.0,
           "close": 128.5,
-          "volume": 37591153.0
+          "volume": 37438747.0
         }
       ],
       "indicators": {
@@ -1512,10 +1512,10 @@
         "ma20": 130.3,
         "ma60": 146.76667,
         "atr14": 6.26351,
-        "rsi14": 44.5075,
+        "rsi14": 44.50751,
         "kd_k": 55.97964,
         "kd_d": 35.11268,
-        "volume_ma20": 26096075.2
+        "volume_ma20": 26088454.9
       },
       "recent_20d_high": 145.5,
       "recent_20d_low": 113.0
@@ -1525,7 +1525,7 @@
       "ticker": "2317.TW",
       "source": "Yahoo Finance via yfinance (unofficial; verify against exchange before real orders)",
       "date": "2026-12-18",
-      "bar_count": 167,
+      "bar_count": 166,
       "ohlcv": [
         {
           "date": "2026-08-10",
@@ -2245,18 +2245,18 @@
           "high": 222.5,
           "low": 217.5,
           "close": 222.5,
-          "volume": 52693456.0
+          "volume": 52169342.0
         }
       ],
       "indicators": {
         "ma5": 213.1,
         "ma20": 216.725,
         "ma60": 233.83333,
-        "atr14": 8.3465,
-        "rsi14": 51.55939,
+        "atr14": 8.34649,
+        "rsi14": 51.55968,
         "kd_k": 60.18034,
         "kd_d": 38.99951,
-        "volume_ma20": 38326730.05
+        "volume_ma20": 38300524.35
       },
       "recent_20d_high": 235.0,
       "recent_20d_low": 201.0
@@ -2266,7 +2266,7 @@
       "ticker": "2382.TW",
       "source": "Yahoo Finance via yfinance (unofficial; verify against exchange before real orders)",
       "date": "2026-12-18",
-      "bar_count": 167,
+      "bar_count": 166,
       "ohlcv": [
         {
           "date": "2026-08-10",
@@ -2986,18 +2986,18 @@
           "high": 282.5,
           "low": 272.5,
           "close": 281.0,
-          "volume": 43295904.0
+          "volume": 43029641.0
         }
       ],
       "indicators": {
         "ma5": 267.8,
         "ma20": 270.025,
         "ma60": 298.175,
-        "atr14": 10.82362,
-        "rsi14": 53.58917,
+        "atr14": 10.82361,
+        "rsi14": 53.58857,
         "kd_k": 60.10775,
         "kd_d": 42.57003,
-        "volume_ma20": 13035968.85
+        "volume_ma20": 13022655.7
       },
       "recent_20d_high": 284.5,
       "recent_20d_low": 247.5
@@ -3007,7 +3007,7 @@
       "ticker": "2303.TW",
       "source": "Yahoo Finance via yfinance (unofficial; verify against exchange before real orders)",
       "date": "2026-12-18",
-      "bar_count": 167,
+      "bar_count": 166,
       "ohlcv": [
         {
           "date": "2026-08-10",
@@ -3727,7 +3727,7 @@
           "high": 90.2,
           "low": 84.2,
           "close": 86.0,
-          "volume": 128295962.0
+          "volume": 127788026.0
         }
       ],
       "indicators": {
@@ -3735,10 +3735,10 @@
         "ma20": 88.275,
         "ma60": 112.83667,
         "atr14": 5.72822,
-        "rsi14": 42.84795,
+        "rsi14": 42.84821,
         "kd_k": 48.77457,
         "kd_d": 34.09955,
-        "volume_ma20": 114132128.5
+        "volume_ma20": 114106731.7
       },
       "recent_20d_high": 99.2,
       "recent_20d_low": 75.3
@@ -3748,7 +3748,7 @@
       "ticker": "2330.TW",
       "source": "Yahoo Finance via yfinance (unofficial; verify against exchange before real orders)",
       "date": "2026-12-18",
-      "bar_count": 167,
+      "bar_count": 166,
       "ohlcv": [
         {
           "date": "2026-08-10",
@@ -4468,18 +4468,18 @@
           "high": 2165.0,
           "low": 2105.0,
           "close": 2125.0,
-          "volume": 50268335.0
+          "volume": 48984013.0
         }
       ],
       "indicators": {
         "ma5": 2057.0,
         "ma20": 2148.75,
         "ma60": 2304.91667,
-        "atr14": 77.78248,
-        "rsi14": 46.89554,
+        "atr14": 77.78247,
+        "rsi14": 46.89541,
         "kd_k": 43.00678,
         "kd_d": 28.29975,
-        "volume_ma20": 36765913.6
+        "volume_ma20": 36701697.5
       },
       "recent_20d_high": 2350.0,
       "recent_20d_low": 1960.0
@@ -4489,7 +4489,7 @@
       "ticker": "2308.TW",
       "source": "Yahoo Finance via yfinance (unofficial; verify against exchange before real orders)",
       "date": "2026-12-18",
-      "bar_count": 167,
+      "bar_count": 166,
       "ohlcv": [
         {
           "date": "2026-08-10",
@@ -5209,18 +5209,18 @@
           "high": 1100.0,
           "low": 1035.0,
           "close": 1050.0,
-          "volume": 14582131.0
+          "volume": 14035164.0
         }
       ],
       "indicators": {
         "ma5": 983.0,
         "ma20": 1068.75,
         "ma60": 1381.5,
-        "atr14": 84.0612,
-        "rsi14": 45.18971,
+        "atr14": 84.06112,
+        "rsi14": 45.18906,
         "kd_k": 44.87337,
         "kd_d": 29.65729,
-        "volume_ma20": 17314089.2
+        "volume_ma20": 17286740.85
       },
       "recent_20d_high": 1305.0,
       "recent_20d_low": 864.0
@@ -5230,7 +5230,7 @@
       "ticker": "2891.TW",
       "source": "Yahoo Finance via yfinance (unofficial; verify against exchange before real orders)",
       "date": "2026-12-18",
-      "bar_count": 167,
+      "bar_count": 166,
       "ohlcv": [
         {
           "date": "2026-08-10",
@@ -5950,7 +5950,7 @@
           "high": 55.9,
           "low": 52.8,
           "close": 52.8,
-          "volume": 348725674.0
+          "volume": 347763816.0
         }
       ],
       "indicators": {
@@ -5958,10 +5958,10 @@
         "ma20": 62.23,
         "ma60": 68.97167,
         "atr14": 2.90876,
-        "rsi14": 23.12768,
+        "rsi14": 23.12781,
         "kd_k": 18.74934,
         "kd_d": 14.67496,
-        "volume_ma20": 90614710.3
+        "volume_ma20": 90566617.4
       },
       "recent_20d_high": 72.5,
       "recent_20d_low": 50.6
@@ -5971,7 +5971,7 @@
       "ticker": "2357.TW",
       "source": "Yahoo Finance via yfinance (unofficial; verify against exchange before real orders)",
       "date": "2026-12-18",
-      "bar_count": 167,
+      "bar_count": 166,
       "ohlcv": [
         {
           "date": "2026-08-10",
@@ -6691,18 +6691,18 @@
           "high": 805.0,
           "low": 765.0,
           "close": 768.0,
-          "volume": 5741003.0
+          "volume": 5667895.0
         }
       ],
       "indicators": {
         "ma5": 743.8,
         "ma20": 775.65,
         "ma60": 877.11667,
-        "atr14": 38.15079,
-        "rsi14": 44.60887,
+        "atr14": 38.15083,
+        "rsi14": 44.60908,
         "kd_k": 49.43871,
         "kd_d": 40.97506,
-        "volume_ma20": 3568471.05
+        "volume_ma20": 3564815.65
       },
       "recent_20d_high": 833.0,
       "recent_20d_low": 700.0
@@ -6712,7 +6712,7 @@
       "ticker": "3711.TW",
       "source": "Yahoo Finance via yfinance (unofficial; verify against exchange before real orders)",
       "date": "2026-12-18",
-      "bar_count": 167,
+      "bar_count": 166,
       "ohlcv": [
         {
           "date": "2026-08-10",
@@ -7432,18 +7432,18 @@
           "high": 560.0,
           "low": 525.0,
           "close": 526.0,
-          "volume": 31473575.0
+          "volume": 31295868.0
         }
       ],
       "indicators": {
         "ma5": 507.7,
         "ma20": 528.075,
         "ma60": 610.075,
-        "atr14": 38.93247,
-        "rsi14": 47.31638,
+        "atr14": 38.93245,
+        "rsi14": 47.31619,
         "kd_k": 48.8281,
         "kd_d": 35.75303,
-        "volume_ma20": 21621382.3
+        "volume_ma20": 21612496.95
       },
       "recent_20d_high": 619.0,
       "recent_20d_low": 446.0
@@ -7453,7 +7453,7 @@
       "ticker": "006208.TW",
       "source": "Yahoo Finance via yfinance (unofficial; verify against exchange before real orders)",
       "date": "2026-12-18",
-      "bar_count": 167,
+      "bar_count": 166,
       "ohlcv": [
         {
           "date": "2026-08-10",
@@ -8173,7 +8173,7 @@
           "high": 208.39999,
           "low": 201.39999,
           "close": 202.55,
-          "volume": 7176958.0
+          "volume": 6933765.0
         }
       ],
       "indicators": {
@@ -8181,10 +8181,10 @@
         "ma20": 206.455,
         "ma60": 230.18833,
         "atr14": 8.09888,
-        "rsi14": 44.574,
+        "rsi14": 44.57384,
         "kd_k": 46.1371,
         "kd_d": 31.55095,
-        "volume_ma20": 5227062.2
+        "volume_ma20": 5214902.55
       },
       "recent_20d_high": 225.5,
       "recent_20d_low": 184.7
@@ -8194,7 +8194,7 @@
       "ticker": "0056.TW",
       "source": "Yahoo Finance via yfinance (unofficial; verify against exchange before real orders)",
       "date": "2026-12-18",
-      "bar_count": 167,
+      "bar_count": 166,
       "ohlcv": [
         {
           "date": "2026-08-10",
@@ -8914,7 +8914,7 @@
           "high": 46.1,
           "low": 44.96,
           "close": 44.97,
-          "volume": 37129910.0
+          "volume": 35594394.0
         }
       ],
       "indicators": {
@@ -8922,10 +8922,10 @@
         "ma20": 46.5635,
         "ma60": 52.29167,
         "atr14": 1.65232,
-        "rsi14": 40.76445,
+        "rsi14": 40.76449,
         "kd_k": 44.00418,
         "kd_d": 32.01784,
-        "volume_ma20": 52977613.7
+        "volume_ma20": 52900837.9
       },
       "recent_20d_high": 49.94,
       "recent_20d_low": 41.44
@@ -8935,7 +8935,7 @@
       "ticker": "00878.TW",
       "source": "Yahoo Finance via yfinance (unofficial; verify against exchange before real orders)",
       "date": "2026-12-18",
-      "bar_count": 167,
+      "bar_count": 166,
       "ohlcv": [
         {
           "date": "2026-08-10",
@@ -9655,7 +9655,7 @@
           "high": 28.25,
           "low": 27.66,
           "close": 27.66,
-          "volume": 36472643.0
+          "volume": 35216908.0
         }
       ],
       "indicators": {
@@ -9663,10 +9663,10 @@
         "ma20": 28.6265,
         "ma60": 32.27017,
         "atr14": 0.85962,
-        "rsi14": 37.98676,
+        "rsi14": 37.98685,
         "kd_k": 40.88864,
         "kd_d": 27.18543,
-        "volume_ma20": 56341485.45
+        "volume_ma20": 56278698.7
       },
       "recent_20d_high": 30.85,
       "recent_20d_low": 25.9
@@ -9676,7 +9676,7 @@
       "ticker": "00919.TW",
       "source": "Yahoo Finance via yfinance (unofficial; verify against exchange before real orders)",
       "date": "2026-12-18",
-      "bar_count": 167,
+      "bar_count": 166,
       "ohlcv": [
         {
           "date": "2026-08-10",
@@ -10396,7 +10396,7 @@
           "high": 25.96,
           "low": 25.58,
           "close": 25.64,
-          "volume": 75959493.0
+          "volume": 74580391.0
         }
       ],
       "indicators": {
@@ -10404,10 +10404,10 @@
         "ma20": 27.461,
         "ma60": 30.23717,
         "atr14": 0.83122,
-        "rsi14": 33.048,
+        "rsi14": 33.04821,
         "kd_k": 33.26233,
         "kd_d": 22.8458,
-        "volume_ma20": 155069921.15
+        "volume_ma20": 155000966.05
       },
       "recent_20d_high": 29.83,
       "recent_20d_low": 23.63
@@ -10417,7 +10417,7 @@
       "ticker": "2603.TW",
       "source": "Yahoo Finance via yfinance (unofficial; verify against exchange before real orders)",
       "date": "2026-12-18",
-      "bar_count": 167,
+      "bar_count": 166,
       "ohlcv": [
         {
           "date": "2026-08-10",
@@ -11137,7 +11137,7 @@
           "high": 257.0,
           "low": 251.0,
           "close": 251.5,
-          "volume": 11646706.0
+          "volume": 11529784.0
         }
       ],
       "indicators": {
@@ -11145,10 +11145,10 @@
         "ma20": 254.325,
         "ma60": 253.04167,
         "atr14": 9.29242,
-        "rsi14": 48.12224,
+        "rsi14": 48.12203,
         "kd_k": 43.94761,
         "kd_d": 40.49784,
-        "volume_ma20": 18679079.85
+        "volume_ma20": 18673233.75
       },
       "recent_20d_high": 271.0,
       "recent_20d_low": 230.0
@@ -11158,7 +11158,7 @@
       "ticker": "2618.TW",
       "source": "Yahoo Finance via yfinance (unofficial; verify against exchange before real orders)",
       "date": "2026-12-18",
-      "bar_count": 167,
+      "bar_count": 166,
       "ohlcv": [
         {
           "date": "2026-08-10",
@@ -11878,7 +11878,7 @@
           "high": 45.55,
           "low": 44.35,
           "close": 45.05,
-          "volume": 55290784.0
+          "volume": 55231297.0
         }
       ],
       "indicators": {
@@ -11886,10 +11886,10 @@
         "ma20": 45.42,
         "ma60": 44.23333,
         "atr14": 2.05968,
-        "rsi14": 50.1797,
+        "rsi14": 50.17962,
         "kd_k": 54.54132,
         "kd_d": 40.16306,
-        "volume_ma20": 46951043.45
+        "volume_ma20": 46948069.1
       },
       "recent_20d_high": 49.95,
       "recent_20d_low": 42.15
@@ -11899,7 +11899,7 @@
       "ticker": "2454.TW",
       "source": "Yahoo Finance via yfinance (unofficial; verify against exchange before real orders)",
       "date": "2026-12-18",
-      "bar_count": 167,
+      "bar_count": 166,
       "ohlcv": [
         {
           "date": "2026-08-10",
@@ -12619,18 +12619,18 @@
           "high": 3790.0,
           "low": 3570.0,
           "close": 3630.0,
-          "volume": 10144109.0
+          "volume": 9647506.0
         }
       ],
       "indicators": {
         "ma5": 3511.0,
         "ma20": 3731.5,
         "ma60": 4095.5,
-        "atr14": 258.92625,
-        "rsi14": 47.13946,
+        "atr14": 258.92668,
+        "rsi14": 47.13949,
         "kd_k": 43.98206,
         "kd_d": 30.38974,
-        "volume_ma20": 10236622.45
+        "volume_ma20": 10211792.3
       },
       "recent_20d_high": 4300.0,
       "recent_20d_low": 3165.0
@@ -12640,7 +12640,7 @@
       "ticker": "3037.TW",
       "source": "Yahoo Finance via yfinance (unofficial; verify against exchange before real orders)",
       "date": "2026-12-18",
-      "bar_count": 167,
+      "bar_count": 166,
       "ohlcv": [
         {
           "date": "2026-08-10",
@@ -13360,18 +13360,18 @@
           "high": 700.0,
           "low": 613.0,
           "close": 633.0,
-          "volume": 48020122.0
+          "volume": 47338573.0
         }
       ],
       "indicators": {
         "ma5": 611.0,
         "ma20": 664.8,
         "ma60": 894.4,
-        "atr14": 69.06344,
-        "rsi14": 43.27977,
+        "atr14": 69.06322,
+        "rsi14": 43.27959,
         "kd_k": 41.70636,
         "kd_d": 31.06629,
-        "volume_ma20": 31344239.65
+        "volume_ma20": 31310162.2
       },
       "recent_20d_high": 858.0,
       "recent_20d_low": 484.5
@@ -13381,7 +13381,7 @@
       "ticker": "2376.TW",
       "source": "Yahoo Finance via yfinance (unofficial; verify against exchange before real orders)",
       "date": "2026-12-18",
-      "bar_count": 167,
+      "bar_count": 166,
       "ohlcv": [
         {
           "date": "2026-08-10",
@@ -14101,18 +14101,18 @@
           "high": 246.0,
           "low": 233.5,
           "close": 238.0,
-          "volume": 20984775.0
+          "volume": 20894093.0
         }
       ],
       "indicators": {
         "ma5": 222.3,
         "ma20": 249.05,
         "ma60": 306.96667,
-        "atr14": 15.41675,
-        "rsi14": 41.98391,
+        "atr14": 15.41677,
+        "rsi14": 41.98354,
         "kd_k": 50.58621,
         "kd_d": 34.02286,
-        "volume_ma20": 9419165.5
+        "volume_ma20": 9414631.4
       },
       "recent_20d_high": 278.0,
       "recent_20d_low": 200.5
@@ -14122,7 +14122,7 @@
       "ticker": "2324.TW",
       "source": "Yahoo Finance via yfinance (unofficial; verify against exchange before real orders)",
       "date": "2026-12-18",
-      "bar_count": 167,
+      "bar_count": 166,
       "ohlcv": [
         {
           "date": "2026-08-10",
@@ -14842,7 +14842,7 @@
           "high": 25.55,
           "low": 24.9,
           "close": 25.1,
-          "volume": 45811326.0
+          "volume": 45765029.0
         }
       ],
       "indicators": {
@@ -14850,10 +14850,10 @@
         "ma20": 25.52,
         "ma60": 31.40583,
         "atr14": 1.19022,
-        "rsi14": 41.30455,
+        "rsi14": 41.30459,
         "kd_k": 51.36776,
         "kd_d": 33.95808,
-        "volume_ma20": 29274446.05
+        "volume_ma20": 29272131.2
       },
       "recent_20d_high": 27.65,
       "recent_20d_low": 22.65
@@ -14863,7 +14863,7 @@
       "ticker": "2882.TW",
       "source": "Yahoo Finance via yfinance (unofficial; verify against exchange before real orders)",
       "date": "2026-12-18",
-      "bar_count": 167,
+      "bar_count": 166,
       "ohlcv": [
         {
           "date": "2026-08-10",
@@ -15583,7 +15583,7 @@
           "high": 96.9,
           "low": 93.6,
           "close": 94.2,
-          "volume": 42062049.0
+          "volume": 41965865.0
         }
       ],
       "indicators": {
@@ -15591,10 +15591,10 @@
         "ma20": 97.46,
         "ma60": 107.035,
         "atr14": 4.23359,
-        "rsi14": 41.48569,
+        "rsi14": 41.48563,
         "kd_k": 49.51547,
         "kd_d": 33.76096,
-        "volume_ma20": 43699284.55
+        "volume_ma20": 43694475.35
       },
       "recent_20d_high": 106.5,
       "recent_20d_low": 85.9
@@ -15604,7 +15604,7 @@
       "ticker": "2886.TW",
       "source": "Yahoo Finance via yfinance (unofficial; verify against exchange before real orders)",
       "date": "2026-12-18",
-      "bar_count": 167,
+      "bar_count": 166,
       "ohlcv": [
         {
           "date": "2026-08-10",
@@ -16324,7 +16324,7 @@
           "high": 46.95,
           "low": 44.75,
           "close": 44.75,
-          "volume": 136912813.0
+          "volume": 137014770.0
         }
       ],
       "indicators": {
@@ -16332,10 +16332,10 @@
         "ma20": 47.74,
         "ma60": 50.77667,
         "atr14": 1.9401,
-        "rsi14": 34.64882,
+        "rsi14": 34.64889,
         "kd_k": 39.66163,
         "kd_d": 40.26655,
-        "volume_ma20": 54512508.6
+        "volume_ma20": 54517606.45
       },
       "recent_20d_high": 55.0,
       "recent_20d_low": 44.1
@@ -16345,7 +16345,7 @@
       "ticker": "5871.TW",
       "source": "Yahoo Finance via yfinance (unofficial; verify against exchange before real orders)",
       "date": "2026-12-18",
-      "bar_count": 167,
+      "bar_count": 166,
       "ohlcv": [
         {
           "date": "2026-08-10",
@@ -17065,7 +17065,7 @@
           "high": 96.5,
           "low": 94.4,
           "close": 94.4,
-          "volume": 9967862.0
+          "volume": 9904377.0
         }
       ],
       "indicators": {
@@ -17073,10 +17073,10 @@
         "ma20": 96.375,
         "ma60": 102.17,
         "atr14": 2.45774,
-        "rsi14": 41.84643,
+        "rsi14": 41.84755,
         "kd_k": 42.06854,
         "kd_d": 30.46142,
-        "volume_ma20": 23925499.3
+        "volume_ma20": 23922325.05
       },
       "recent_20d_high": 103.5,
       "recent_20d_low": 91.6
@@ -17086,7 +17086,7 @@
       "ticker": "1301.TW",
       "source": "Yahoo Finance via yfinance (unofficial; verify against exchange before real orders)",
       "date": "2026-12-18",
-      "bar_count": 167,
+      "bar_count": 166,
       "ohlcv": [
         {
           "date": "2026-08-10",
@@ -17806,7 +17806,7 @@
           "high": 59.0,
           "low": 56.1,
           "close": 57.7,
-          "volume": 156452332.0
+          "volume": 156391035.0
         }
       ],
       "indicators": {
@@ -17814,10 +17814,10 @@
         "ma20": 59.07,
         "ma60": 66.94833,
         "atr14": 3.40457,
-        "rsi14": 43.57364,
+        "rsi14": 43.57375,
         "kd_k": 41.86232,
         "kd_d": 30.69933,
-        "volume_ma20": 30626007.95
+        "volume_ma20": 30622943.1
       },
       "recent_20d_high": 65.0,
       "recent_20d_low": 50.5
@@ -17827,7 +17827,7 @@
       "ticker": "1216.TW",
       "source": "Yahoo Finance via yfinance (unofficial; verify against exchange before real orders)",
       "date": "2026-12-18",
-      "bar_count": 167,
+      "bar_count": 166,
       "ohlcv": [
         {
           "date": "2026-08-10",
@@ -18547,7 +18547,7 @@
           "high": 77.7,
           "low": 76.3,
           "close": 77.2,
-          "volume": 18341077.0
+          "volume": 18302567.0
         }
       ],
       "indicators": {
@@ -18555,10 +18555,10 @@
         "ma20": 77.4,
         "ma60": 77.32833,
         "atr14": 1.97939,
-        "rsi14": 48.23966,
+        "rsi14": 48.23998,
         "kd_k": 46.36623,
         "kd_d": 53.99971,
-        "volume_ma20": 13861644.65
+        "volume_ma20": 13859719.15
       },
       "recent_20d_high": 80.0,
       "recent_20d_low": 74.2
