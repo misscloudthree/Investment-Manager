@@ -39,7 +39,7 @@
         "entry_date": "2026-12-22",
         "entry_price": 55.3276,
         "entry_debit": 6371.746568643749,
-        "days_held": 0,
+        "days_held": 1,
         "stop": 52.2,
         "target": 60.3,
         "max_hold_days": 3
@@ -387,6 +387,13 @@
           "position_market_value": 6336.5,
           "equity": 99767.6,
           "mark_basis": "estimated liquidation, incl. fees and slippage"
+        },
+        {
+          "date": "2026-12-23",
+          "cash": 93462.29,
+          "position_market_value": 6348.0,
+          "equity": 99779.04,
+          "mark_basis": "estimated liquidation, incl. fees and slippage"
         }
       ],
       "pending": null,
@@ -607,6 +614,13 @@
           "position_market_value": 0.0,
           "equity": 100000.0,
           "mark_basis": "estimated liquidation, incl. fees and slippage"
+        },
+        {
+          "date": "2026-12-23",
+          "cash": 100000.0,
+          "position_market_value": 0.0,
+          "equity": 100000.0,
+          "mark_basis": "estimated liquidation, incl. fees and slippage"
         }
       ],
       "pending": null,
@@ -615,24 +629,24 @@
     }
   },
   "ab_waiting_confirmation": {
-    "plan_id": "2026-12-22-2891-MEAN_REVERSION",
-    "symbol": "2891",
+    "plan_id": "2026-12-23-3037-MEAN_REVERSION",
+    "symbol": "3037",
     "strategy": "MEAN_REVERSION",
-    "signal_date": "2026-12-22",
-    "entry_limit": 55.1,
-    "stop": 52.134,
-    "target": 60.043,
+    "signal_date": "2026-12-23",
+    "entry_limit": 532.0,
+    "stop": 455.457,
+    "target": 659.571,
     "max_hold_days": 3,
-    "shares": 120,
-    "estimated_net_loss": -399.45,
-    "estimated_net_win": 544.96,
-    "net_rr": 1.364,
+    "shares": 5,
+    "estimated_net_loss": -399.05,
+    "estimated_net_win": 616.5,
+    "net_rr": 1.545,
     "status": "RESEARCH_PENDING",
     "execution_rule": "Next session open <= limit AND open > stop; fill at min(open, limit) with adverse slippage; otherwise unfilled; ambiguous daily bar treated conservatively.",
     "reversal_candle": false,
-    "close_location": 0.0,
-    "signal_high": 57.0,
-    "signal_low": 55.1,
+    "close_location": 0.049,
+    "signal_high": 590.0,
+    "signal_low": 529.0,
     "user_label": "A 積極低接研究 / B 反彈確認研究"
   },
   "ab_started_after_date": "2026-10-28",
